@@ -56,9 +56,11 @@ export default function OscarBosettiPage() {
           <p>{"Hola Santi. Se agravó la situación de Oscar. Lo están trasladando a un lugar de más complejidad, el ICBA. Parece que no hay muchas chances. Me estoy yendo a BA. Me lleva Valen."}</p>
         </blockquote>
 
-        <p>{"Quedé congelado. Me dije a mí mismo, no debe ser tan grave."}<br />{"Mi mamá ha acompañado a Oscar en decenas de estas situaciones, y nunca me había mandado un mensaje así. Ahí me preocupé en serio."}</p>
+        <p>{"Quedé congelado. Mi mamá ha acompañado a Oscar en decenas de estas situaciones, y nunca me había mandado un mensaje así."}</p>
 
-        <p>{"No podía trabajar. Me fui a duchar para tratar de despejar. Cómo que “no hay muchas chances”? Cómo se va a morir Oscar? Si ayer estaba bien! Decidí, ante la duda, sacar el primer avión que saliera a Buenos Aires. Con la esperanza de que esto va a ser solo un susto y vamos a tener Oscar para rato. Por eso estoy escribiendo esto desde el aire."}</p>
+        <p>{"No podía trabajar. Me fui a duchar para tratar de despejar. Cómo que “no hay muchas chances”? Cómo se va a morir Oscar? Si ayer estaba bien! Decidí, ante la duda, sacar el primer avión a Buenos Aires. Con la esperanza de que esto va a ser solo un susto y vamos a tener Oscar para rato."}</p>
+
+        <p>{"Por eso estoy escribiendo esto mientras vuelo."}</p>
 
         <p>{"Mientras armaba la valija, se me vino a la cabeza el poema Límites, de Borges:"}</p>
 
@@ -165,7 +167,7 @@ export default function OscarBosettiPage() {
           <cite>{"Jorge Luis Borges, 1960"}</cite>
         </blockquote>
 
-        <p>{"Cuando lo leí por primera vez, se quedó conmigo la primera parte:"}</p>
+        <p>{"Este poema me lo había compartido un amigo cuando me estaba yendo del país. Estábamos reflexionando sobre lo lindo que fue vivir en Avenida Melián y preguntándonos si alguna vez volveríamos a frecuentar tanto las hermosas calles de la zona."}</p>
 
         <blockquote className="post-verse">
           <p>
@@ -174,22 +176,10 @@ export default function OscarBosettiPage() {
             {"una habrá (no sé cuál) que he recorrido"}
             <br />
             {"ya por última vez, indiferente"}
-            <br />
-            {"y sin adivinarlo, sometido"}
-          </p>
-
-          <p>
-            {"a Quién prefija omnipotentes normas"}
-            <br />
-            {"y una secreta y rígida medida"}
-            <br />
-            {"a las sombras, los sueños y las formas"}
-            <br />
-            {"que destejen y tejen esta vida."}
           </p>
         </blockquote>
 
-        <p>{"Me lo había compartido un amigo cuando me estaba yendo del país. Estábamos reflexionando sobre qué lindo fue vivir en avenida Melián y preguntándonos si alguna vez me mudaría de nuevo ahí. Ahora, un poco menos alegre, la parte que resonaba conmigo era:"}</p>
+        <p>{"Ahora, un poco menos alegre, la parte que resonaba conmigo era:"}</p>
 
         <blockquote className="post-verse">
           <p>
@@ -203,17 +193,17 @@ export default function OscarBosettiPage() {
           </p>
         </blockquote>
 
-        <p>{"Quiero creer que este no es el final de mi relación con Oscar. Quiero creer que esa última vez que nos vimos, en mi casa, no me despedí de él sin saberlo. En el fondo, todavía creo que va a salir de esta, aunque los médicos nos vienen diciendo que las chances son muy bajas."}</p>
+        <p>{"Quiero creer que este no es el final de mi relación con Oscar. Quiero creer que esa última vez que nos vimos, en mi casa, no me despedí de él sin saberlo. En el fondo, todavía creo que va a salir de esta."}</p>
 
         <p>{"Mi mamá y él están juntos desde antes de que yo tuviera conciencia."}</p>
 
         <p>{"Naturalmente, no recuerdo cuando fue que nos conocimos."}<br />{"Lo que sí recuerdo muy bien es que, cuando lo conocí, no lo quería ni un poquito."}<br />{"No por él."}<br />{"Oscar no tenía nada que ver."}<br />{"Había dos razones."}</p>
 
-        <p>{"La primera era que todos mis amiguitos de la primaria tenían a sus padres juntos. Yo no. Me torturaban a preguntas sobre cómo era esa anomalía, qué se sentía, con quién pasaba la Navidad, si se llevaban bien, cómo había pasado. Todo sin filtro ni suavizante, con esa curiosidad de los chicos a la que ninguna respuesta le alcanza."}</p>
+        <p>{"La primera era que todos mis amiguitos de la primaria tenían a sus padres juntos. Yo no. Me torturaban a preguntas sobre esa anomalía. Qué se sentía? Con quién pasaba la Navidad? Se llevaban bien mis papás? Cómo había pasado?"}<br />{"Todo sin filtro ni suavizante, con esa curiosidad de los chicos a los que ninguna respuesta les alcanza."}</p>
 
         <p>{"Cada vez que lo veía a Oscar, me acordaba de todas esas preguntas incómodas. De que mi familia no era como la de mis amigos."}</p>
 
-        <p>{"La segunda razón era que a mí me gustaba dormir con mi mamá, en la misma cama, porque me daba miedo dormir solo."}</p>
+        <p>{"La segunda razón era que a mí me gustaba dormir con mi mamá."}<br />{"En la misma cama. Todas las noches."}<br />{"Me daba profundo miedo dormir solo."}</p>
 
         <p>{"Cuando Oscar venía de Buenos Aires, mi lugar dejaba de ser mío. Me mandaban a mi pieza, a dormir solo con mis miedos."}</p>
 
@@ -233,9 +223,9 @@ export default function OscarBosettiPage() {
 
         <p>{"Al principio, por un tema de valores y moral, no me interesaban ni un poquito los regalos que tenía para ofrecerme."}</p>
 
-        <p>{"El problema es que, como buen periodista, el Enemigo siempre me hacía muy buenas preguntas sobre qué me gustaba. Por eso sus regalos eran tan acertados."}<br />{"Pasaporte de Mundo Gaturro, álbum del Mundial, los paquetes de figuritas, cartas de Dragon Ball Z y más cosas porteñas que no eran tan comunes en Paraná (o que mi mamá no me quería comprar)."}</p>
+        <p>{"El problema era que, como buen periodista, el Enemigo siempre me hacía buenas preguntas sobre lo que me gustaba. Lo que hacía que sus regalos fueran muy acertados."}<br />{"Pasaporte de Mundo Gaturro, álbum del Mundial, los paquetes de figuritas, cartas de Dragon Ball Z, muñecos de 100% Lucha y más cosas porteñas que no eran tan comunes en Paraná (o que mi mamá no quería comprarme)."}</p>
 
-        <p>{"No sé si fueron los regalos, siempre tan bien elegidos; las visitas a Buenos Aires, cuando nos mostraba la ciudad y yo descubría que todos los porteños parecían hablar así de raro; las incontables veces que nos llevaba a comer a lugares nuevos, donde veía cómo todos los mozos lo querían; sus ganas de hablar, de las que nunca podían escapar los taxistas; o las charlas en las que siempre me preguntaba por mis pasiones, como si a él también le interesaran. No sé cuál de esas cosas me fue ablandando, o si fue la suma de todas y de alguna más. Sé que, poco a poco, el Enemigo dejó de serlo y empezó a tener otros nombres. Oscar, Oscarcito, Osqui, Wancosqui, Rulo."}</p>
+        <p>{"No sé si fueron los regalos, siempre bien elegidos; las visitas a Buenos Aires, donde nos mostraba la ciudad y yo descubría que todos los porteños parecían hablar así de raro; las veces que nos llevaba a comer a lugares nuevos, donde veía cómo todos los mozos lo querían; sus ganas de hablar, de las que nunca podían escapar los taxistas; o las charlas en las que siempre me preguntaba por mis pasiones, como si a él también le interesaran. No sé cuál de esas cosas me fue ablandando o si fue la sumatoria. Lo que sí sé es que, poco a poco, el Enemigo dejó de serlo y empezó a tomar otros nombres. Oscar, Oscarcito, Osqui, Wancosqui, Rulo."}</p>
 
         <p>{"A medida que crecía, me iba amigando con la idea de que mi familia no era como las demás, pero que así me gustaba. Me gustaba más mi familia con Oscar siendo parte de ella."}</p>
 
@@ -251,9 +241,25 @@ export default function OscarBosettiPage() {
 
         <p>{"Oscar murió el domingo 27 de septiembre."}</p>
 
-        <p>{"Ese día a la mañana llovió, a la tarde salió el sol. Su Ferro que tanto quería ganó."}</p>
+        <p>{"Ese día a la mañana llovió, a la tarde salió el sol."}<br />{"Ferro Carril Oeste, el club de sus amores, le ganó 1 a 0 a Defensores de Belgrano, de visitante en el Bajo Núñez. Sé que le hubiese encantado escucharlo por la radio que tanto amaba y a la que le dedicó su vida."}</p>
 
-        <p>{"Te voy a extrañar, Oscar. Te quise mucho."}</p>
+        <p>{"Gracias Oscar. Por enseñarme a Sabina, por llevarme a verlo en vivo. Por mostrarme Buenos Aires. Por compartir conmigo el amor por la literatura, los libros y la palabra. Por enseñarme a escuchar y hacer preguntas. Gracias por ser parte de mi familia. Te voy a extrañar Oscar. Te quiero y te quise mucho."}</p>
+
+        <blockquote className="post-verse">
+          <p>
+            <a
+              href="https://www.youtube.com/watch?v=1CGau_Uq8oU"
+              target="_blank"
+              rel="noreferrer"
+            >
+              {"Cuando la muerte venga a visitarme"}
+              <br />
+              {"no me despiertes, déjame dormir,"}
+              <br />
+              {"aquí he vivido, aquí quiero quedarme,"}
+            </a>
+          </p>
+        </blockquote>
 
         <div className="post-photo-gallery">
           <PostPhoto
